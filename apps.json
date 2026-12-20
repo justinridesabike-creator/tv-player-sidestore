@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.17",
+          "buildVersion": "17",
+          "date": "2026-12-20T12:43:24Z",
+          "localizedDescription": "Merge pull request #30 from justinridesabike-creator/claude/iphone-guide-landscape",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.17/IPTVPlayer.ipa",
+          "size": 51298197,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.15",
           "buildVersion": "15",
           "date": "2026-12-20T12:33:34Z",
