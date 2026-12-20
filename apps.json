@@ -13,7 +13,17 @@
       "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
       "tintColor": "#0A0C11",
       "category": "entertainment",
-      "versions": []
+      "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-20T01:41:44Z",
+          "localizedDescription": "Merge pull request #25 from justinridesabike-creator/claude/pip-when-leaving-app",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.6/IPTVPlayer.ipa",
+          "size": 51296455,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []
