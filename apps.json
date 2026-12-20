@@ -1,0 +1,20 @@
+{
+  "name": "IPTV Player",
+  "identifier": "com.justinevans.iptvplayer.source",
+  "subtitle": "Justin's TV player for iPhone and iPad",
+  "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
+  "apps": [
+    {
+      "name": "IPTV Player",
+      "bundleIdentifier": "com.justinevans.iptvplayer",
+      "developerName": "Justin Evans",
+      "subtitle": "Live TV, movies and series",
+      "localizedDescription": "Justin's TV player. New builds appear here automatically.",
+      "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
+      "tintColor": "#0A0C11",
+      "category": "entertainment",
+      "versions": []
+    }
+  ],
+  "news": []
+}
