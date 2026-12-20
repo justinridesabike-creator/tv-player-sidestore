@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-20T01:52:51Z",
+          "localizedDescription": "Merge pull request #26 from justinridesabike-creator/claude/setup-code",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.8/IPTVPlayer.ipa",
+          "size": 51297258,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.6",
           "buildVersion": "6",
           "date": "2026-12-20T01:41:44Z",
