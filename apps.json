@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.33",
+          "buildVersion": "33",
+          "date": "2026-12-26T19:29:22Z",
+          "localizedDescription": "Merge pull request #40 from justinridesabike-creator/claude/project-thread-7a69jw",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.33/IPTVPlayer.ipa",
+          "size": 51320656,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.31",
           "buildVersion": "31",
           "date": "2026-12-26T03:13:14Z",
@@ -93,15 +102,6 @@
           "localizedDescription": "Merge pull request #31 from justinridesabike-creator/claude/project-thread-h8ecx2",
           "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.20/IPTVPlayer.ipa",
           "size": 51298367,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.17",
-          "buildVersion": "17",
-          "date": "2026-12-20T12:43:24Z",
-          "localizedDescription": "Merge pull request #30 from justinridesabike-creator/claude/iphone-guide-landscape",
-          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.17/IPTVPlayer.ipa",
-          "size": 51298197,
           "minOSVersion": "15.0"
         }
       ]
