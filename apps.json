@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.44",
+          "buildVersion": "44",
+          "date": "2026-12-28T01:38:54Z",
+          "localizedDescription": "Merge pull request #51 from justinridesabike-creator/claude/project-thread-b3x06s",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.44/IPTVPlayer.ipa",
+          "size": 51527687,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.43",
           "buildVersion": "43",
           "date": "2026-12-28T01:33:12Z",
@@ -93,15 +102,6 @@
           "localizedDescription": "Merge pull request #42 from justinridesabike-creator/claude/project-thread-b3x06s",
           "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.35/IPTVPlayer.ipa",
           "size": 51322335,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.33",
-          "buildVersion": "33",
-          "date": "2026-12-26T19:29:22Z",
-          "localizedDescription": "Merge pull request #40 from justinridesabike-creator/claude/project-thread-7a69jw",
-          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.33/IPTVPlayer.ipa",
-          "size": 51320656,
           "minOSVersion": "15.0"
         }
       ]
