@@ -1,11 +1,11 @@
 {
-  "name": "IPTV Player",
+  "name": "Boone Tube",
   "identifier": "com.justinevans.iptvplayer.source",
   "subtitle": "Justin's TV player for iPhone and iPad",
   "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
   "apps": [
     {
-      "name": "IPTV Player",
+      "name": "Boone Tube",
       "bundleIdentifier": "com.justinevans.iptvplayer",
       "developerName": "Justin Evans",
       "subtitle": "Live TV, movies and series",
@@ -14,6 +14,15 @@
       "tintColor": "#0A0C11",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.0.41",
+          "buildVersion": "41",
+          "date": "2026-12-28T01:20:19Z",
+          "localizedDescription": "Merge pull request #48 from justinridesabike-creator/claude/project-thread-b3x06s",
+          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.41/IPTVPlayer.ipa",
+          "size": 51534533,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.40",
           "buildVersion": "40",
@@ -93,15 +102,6 @@
           "localizedDescription": "Merge pull request #38 from justinridesabike-creator/claude/project-thread-q9yrts",
           "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.30/IPTVPlayer.ipa",
           "size": 51320162,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.29",
-          "buildVersion": "29",
-          "date": "2026-12-26T03:05:45Z",
-          "localizedDescription": "Merge pull request #37 from justinridesabike-creator/claude/project-thread-q9yrts",
-          "downloadURL": "https://github.com/justinridesabike-creator/tv-player-sidestore/releases/download/v2.0.29/IPTVPlayer.ipa",
-          "size": 51319846,
           "minOSVersion": "15.0"
         }
       ]
