@@ -2,7 +2,7 @@
   "name": "Boone Tube",
   "identifier": "com.justinevans.iptvplayer.source",
   "subtitle": "Justin's TV player for iPhone and iPad",
-  "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png?v=2",
   "apps": [
     {
       "name": "Boone Tube",
@@ -10,7 +10,7 @@
       "developerName": "Justin Evans",
       "subtitle": "Live TV, movies and series",
       "localizedDescription": "Justin's TV player. New builds appear here automatically.",
-      "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/justinridesabike-creator/tv-player-sidestore/main/icon.png?v=2",
       "tintColor": "#0A0C11",
       "category": "entertainment",
       "versions": [
